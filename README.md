@@ -30,50 +30,13 @@ const isixzz = {
 
 ## Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://isixzz-apiz.vercel.app/"><img src="https://file.dnuz.top/m60zo9.png" width="100%" alt="isixzz-apiz" /></a>
-<h3>isixzz-apiz</h3>
-<p>Free REST API for developers.</p>
-<a href="https://isixzz-apiz.vercel.app/">Live site →</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/isixzzdev/Shizuka-Open"><img src="https://file.dnuz.top/dfi4om.png" width="100%" alt="Shizuka-Open" /></a>
-<h3>Shizuka-Open</h3>
-<p>Free multi-session WhatsApp pairing bot for the Pterodactyl panel.</p>
-<a href="https://github.com/isixzzdev/Shizuka-Open">Repository →</a>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<a href="https://agro-biz-omega.vercel.app/"><img src="https://file.dnuz.top/4uorqu.png" width="100%" alt="Agro Biz" /></a>
-<h3>Agro Biz</h3>
-<p>AI bot where farmers ask questions about crops.</p>
-<a href="https://agro-biz-omega.vercel.app/">Live site →</a>
-</td>
-<td valign="top">
-<a href="https://liora.kcey.online/"><img src="https://file.dnuz.top/94a8ve.png" width="100%" alt="Liora MD Mini Bot" /></a>
-<h3>Liora MD Mini Bot</h3>
-<p>Multi-session Baileys bot that connects many users.</p>
-<a href="https://liora.kcey.online/">Live site →</a>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<a href="https://dark-verse-gamma.vercel.app/"><img src="https://file.dnuz.top/yfh9xi.png" width="100%" alt="Dark Verse" /></a>
-<h3>Dark Verse</h3>
-<p>Community app for developer teams: posts, new projects and a leaderboard.</p>
-<a href="https://dark-verse-gamma.vercel.app/">Live site →</a>
-</td>
-<td valign="top">
-<a href="https://isixzz-snippets.vercel.app/"><img src="https://file.dnuz.top/q83gry.png" width="100%" alt="E6'zz Snippets" /></a>
-<h3>E6'zz Snippets</h3>
-<p>Code snippets for WhatsApp bot developers.</p>
-<a href="https://isixzz-snippets.vercel.app/">Live site →</a>
-</td>
-</tr>
-</table>
+<div align="center">
+
+<img src="./carousel.svg" width="640" alt="Carousel of featured projects" />
+
+<a href="https://isixzz-apiz.vercel.app/">isixzz-apiz</a> · <a href="https://github.com/isixzzdev/Shizuka-Open">Shizuka-Open</a> · <a href="https://agro-biz-omega.vercel.app/">Agro Biz</a> · <a href="https://liora.kcey.online/">Liora MD Mini Bot</a> · <a href="https://dark-verse-gamma.vercel.app/">Dark Verse</a> · <a href="https://isixzz-snippets.vercel.app/">E6'zz Snippets</a>
+
+</div>
 
 <!-- Add your portfolio link here when it is live: [Portfolio](https://your-link) -->
 
